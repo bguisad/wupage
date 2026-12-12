@@ -4,8 +4,7 @@ import { uiIconMarkup } from "./ui-icons";
 
 const uiMarks = {
   generic: uiIconMarkup("code"),
-  local: uiIconMarkup("display"),
-  niutrans: uiIconMarkup("internet")
+  local: uiIconMarkup("display")
 };
 const serviceMarks = {
   tencent: '<svg viewBox="0 0 24 24"><rect x="1" y="1" width="22" height="22" rx="6" fill="#1677ff"/><path d="M6 7h12v3h-4.5v8h-3v-8H6Z" fill="#fff"/></svg>',
