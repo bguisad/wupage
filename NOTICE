@@ -27,3 +27,6 @@ Their notices are included with the corresponding resources, including:
 - ocr-runtime/: OpenCV and ONNX Runtime licenses and notices.
 - licenses/: UI icon and RE2JS licenses.
 - pdf-fonts/: SIL Open Font License and optional font provenance.
+
+The NiuTrans service icon uses the original mark from https://niutrans.com/favicon.ico.
+The mark belongs to its respective owner and identifies the translation service.

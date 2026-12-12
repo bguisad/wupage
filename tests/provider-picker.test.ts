@@ -29,6 +29,17 @@ describe("provider icon picker", () => {
     expect(document.querySelectorAll("img, script")).toHaveLength(0);
   });
 
+  it("uses the bundled NiuTrans mark in the list and on the selected service", () => {
+    const select = setup();
+    const choice = document.querySelector<HTMLButtonElement>('[data-value="niutrans"]')!;
+    const mark = choice.querySelector('[data-provider-icon="niutrans"] svg image')?.getAttribute("href");
+    expect(mark).toMatch(/^data:image\/x-icon;base64,/);
+    select.value = "niutrans";
+    select.dispatchEvent(new Event("change"));
+    expect(document.querySelector('.wupage-provider-trigger [data-provider-icon="niutrans"] svg image')
+      ?.getAttribute("href")).toBe(mark);
+  });
+
   it("updates the original select and emits one change when a service is chosen", () => {
     const select = setup();
     const onChange = vi.fn();
